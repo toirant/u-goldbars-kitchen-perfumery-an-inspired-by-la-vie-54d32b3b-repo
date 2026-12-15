@@ -25,3 +25,5 @@ OUTPUT_DIR=out python3 main.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
